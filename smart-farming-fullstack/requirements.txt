@@ -1,0 +1,10 @@
+streamlit
+pandas
+numpy
+scikit-learn==1.9.1
+joblib
+pillow
+keras
+jax
+h5py
+werkzeug
